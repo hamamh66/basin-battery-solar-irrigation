@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Basin-battery substitution in solar-powered oasis irrigation: companion code"
+type: software
+license: MIT
+authors:
+  - family-names: Hamam
+    given-names: Habib
+    affiliation: "Université de Moncton"
+repository-code: "https://github.com/hamamh66/basin-battery-solar-irrigation"
+version: "1.0.0"
+date-released: "2026-11-26"
