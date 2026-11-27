@@ -1,7 +1,7 @@
 {
   "title": "Basin-battery substitution in solar-powered oasis irrigation: companion code",
   "upload_type": "software",
-  "description": "Notebook that models a photovoltaic pumping system with an elevated basin, a battery and a gravity-fed drip network for a one-hectare date-palm plot in Adrar, Algeria, using NASA POWER hourly data (2019-2023). It verifies the simulator, computes linear lower bounds on the basin and battery needed for PV-only pumping, schedules daily operation with three objectives (service deficit, battery life from cyclic rainflow counting, pump wear index), and compares MOPSO, a trigger-matched restart variant, MOEHO, a stagnation-triggered PSO-EHO hybrid, NSGA-II and a rule-based controller.",
+  "description": "Notebook that models a photovoltaic pumping system with an elevated basin, a battery and a gravity-fed drip network for a 2.5 ha date-palm grove in Adrar, Algeria, using NASA POWER hourly data (2019-2023). It verifies the simulator, computes linear lower bounds on the basin and battery needed for PV-only pumping, schedules daily operation with three objectives (service deficit, battery life from cyclic rainflow counting, pump wear index), and compares MOPSO, a trigger-matched restart variant, MOEHO, a stagnation-triggered PSO-EHO hybrid, NSGA-II and a rule-based controller.",
   "creators": [
     {
       "name": "Hamam, Habib",
